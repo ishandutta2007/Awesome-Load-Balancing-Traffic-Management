@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="50%" stop-color="#111b33"/>
+      <stop offset="100%" stop-color="#0d1526"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="flowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="80" x2="1200" y2="80"/>
+    <line x1="0" y1="160" x2="1200" y2="160"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="320"/>
+    <line x1="400" y1="0" x2="400" y2="320"/>
+    <line x1="600" y1="0" x2="600" y2="320"/>
+    <line x1="800" y1="0" x2="800" y2="320"/>
+    <line x1="1000" y1="0" x2="1000" y2="320"/>
+  </g>
+
+  <!-- Background Dynamic Traffic Flow Lines (behind text) -->
+  <g fill="none" stroke="url(#flowGrad)" stroke-width="2">
+    <path d="M 40,160 C 160,60 280,60 400,160 S 640,260 760,160 S 1000,60 1160,160" stroke-dasharray="10 8">
+      <animate attributeName="stroke-dashoffset" from="180" to="0" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 40,160 C 160,260 280,260 400,160 S 640,60 760,160 S 1000,260 1160,160" stroke-dasharray="8 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="180" dur="6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Traffic Nodes (edges only, never overlapping center text) -->
+  <g filter="url(#glow)">
+    <circle cx="90" cy="160" r="6" fill="#38bdf8">
+      <animate attributeName="r" values="5;8;5" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1110" cy="100" r="5" fill="#818cf8">
+      <animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1110" cy="160" r="5" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1110" cy="220" r="5" fill="#c084fc">
+      <animate attributeName="r" values="4;7;4" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Backdrop Pill for Guaranteed Readability -->
+  <rect x="170" y="72" width="860" height="176" rx="14" fill="#0a0f1e" fill-opacity="0.82" stroke="#334155" stroke-width="1"/>
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="138" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="url(#accentGrad)" letter-spacing="0.5">
+    Awesome Load Balancing &amp; Traffic Management
+  </text>
+  <text x="600" y="180" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" fill="#cbd5e1" letter-spacing="0.3">
+    Curated SaaS Platforms, L4/L7 Proxies, eBPF/XDP, Kubernetes Gateway API &amp; Service Mesh
+  </text>
+
+  <!-- Foreground Status Pills -->
+  <g transform="translate(365, 204)">
+    <rect x="0" y="0" width="110" height="24" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+    <text x="55" y="16" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#38bdf8" font-weight="600">L4 / L7 Proxies</text>
+
+    <rect x="125" y="0" width="110" height="24" rx="12" fill="#1e293b" stroke="#818cf8" stroke-width="1"/>
+    <text x="180" y="16" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#818cf8" font-weight="600">eBPF / XDP</text>
+
+    <rect x="250" y="0" width="110" height="24" rx="12" fill="#1e293b" stroke="#c084fc" stroke-width="1"/>
+    <text x="305" y="16" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#c084fc" font-weight="600">GSLB &amp; Mesh</text>
+
+    <rect x="375" y="0" width="95" height="24" rx="12" fill="#1e293b" stroke="#34d399" stroke-width="1"/>
+    <text x="422" y="16" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#34d399" font-weight="600">SaaS &amp; OSS</text>
+  </g>
+</svg>
