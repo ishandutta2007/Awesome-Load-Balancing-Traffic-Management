@@ -53,81 +53,81 @@ The global Load Balancer and Application Delivery Controller (ADC) market is val
 
 ## 🚀 Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Caddy (`caddyserver/caddy`)](https://github.com/caddyserver/caddy)** [![GitHub stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
+- **[Caddy (`caddyserver/caddy`)](https://github.com/caddyserver/caddy)** [![GitHub_Stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
   Apache-2.0 extensible Go web server and reverse proxy featuring automatic HTTPS/TLS management, HTTP/3 support, health checks, and JSON/Caddyfile dynamic configuration.
 
-- **[Traefik Proxy (`traefik/traefik`)](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
+- **[Traefik Proxy (`traefik/traefik`)](https://github.com/traefik/traefik)** [![GitHub_Stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
   MIT-licensed cloud-native application proxy and Kubernetes Ingress/Gateway API controller automatically discovering services and provisioning Let's Encrypt TLS certificates.
 
-- **[Kong Gateway (`Kong/kong`)](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
+- **[Kong Gateway (`Kong/kong`)](https://github.com/Kong/kong)** [![GitHub_Stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
   Apache-2.0 cloud-native API gateway and load balancer built on OpenResty/NGINX offering upstream health checks, ring-balancer consistent hashing, and extensible plugins.
 
-- **[Istio (`istio/istio`)](https://github.com/istio/istio)** [![GitHub stars](https://img.shields.io/github/stars/istio/istio?style=social&color=white)](https://github.com/istio/istio/stargazers)  
+- **[Istio (`istio/istio`)](https://github.com/istio/istio)** [![GitHub_Stars](https://img.shields.io/github/stars/istio/istio?style=social&color=white)](https://github.com/istio/istio/stargazers)  
   CNCF graduated service mesh providing Envoy-based Layer 7 traffic management, mTLS, canary rollouts, fault injection, and Kubernetes Gateway API support.
 
-- **[Nginx Proxy Manager (`NginxProxyManager/nginx-proxy-manager`)](https://github.com/NginxProxyManager/nginx-proxy-manager)** [![GitHub stars](https://img.shields.io/github/stars/NginxProxyManager/nginx-proxy-manager?style=social&color=white)](https://github.com/NginxProxyManager/nginx-proxy-manager/stargazers)  
+- **[Nginx Proxy Manager (`NginxProxyManager/nginx-proxy-manager`)](https://github.com/NginxProxyManager/nginx-proxy-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/NginxProxyManager/nginx-proxy-manager?style=social&color=white)](https://github.com/NginxProxyManager/nginx-proxy-manager/stargazers)  
   MIT-licensed Docker-based GUI for managing NGINX reverse proxy hosts, upstream load balancing, access lists, and Let's Encrypt SSL certificates.
 
-- **[NGINX (`nginx/nginx`)](https://github.com/nginx/nginx)** [![GitHub stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
+- **[NGINX (`nginx/nginx`)](https://github.com/nginx/nginx)** [![GitHub_Stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
   BSD-2-Clause event-driven HTTP/3, gRPC, and TCP/UDP reverse proxy and load balancer powering high-traffic web infrastructure and Kubernetes Ingress deployments.
 
-- **[Envoy Proxy (`envoyproxy/envoy`)](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+- **[Envoy Proxy (`envoyproxy/envoy`)](https://github.com/envoyproxy/envoy)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
   CNCF graduated high-performance C++ Layer 7 edge and service proxy featuring dynamic xDS configuration, HTTP/3, gRPC load balancing, circuit breaking, and outlier detection.
 
-- **[Cloudflare Pingora (`cloudflare/pingora`)](https://github.com/cloudflare/pingora)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/pingora?style=social&color=white)](https://github.com/cloudflare/pingora/stargazers)  
+- **[Cloudflare Pingora (`cloudflare/pingora`)](https://github.com/cloudflare/pingora)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudflare/pingora?style=social&color=white)](https://github.com/cloudflare/pingora/stargazers)  
   Apache-2.0 memory-safe, multi-threaded Rust framework built by Cloudflare to construct programmable, ultra-high-throughput Layer 4/7 proxies and load balancers.
 
-- **[Cilium (`cilium/cilium`)](https://github.com/cilium/cilium)** [![GitHub stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
+- **[Cilium (`cilium/cilium`)](https://github.com/cilium/cilium)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
   CNCF graduated eBPF-based networking, observability, and security platform providing kube-proxy replacement, Maglev consistent hashing, BGP Anycast, and Gateway API routing.
 
-- **[Ingress-NGINX (`kubernetes/ingress-nginx`)](https://github.com/kubernetes/ingress-nginx)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes/ingress-nginx?style=social&color=white)](https://github.com/kubernetes/ingress-nginx/stargazers)  
+- **[Ingress-NGINX (`kubernetes/ingress-nginx`)](https://github.com/kubernetes/ingress-nginx)** [![GitHub_Stars](https://img.shields.io/github/stars/kubernetes/ingress-nginx?style=social&color=white)](https://github.com/kubernetes/ingress-nginx/stargazers)  
   Apache-2.0 official Kubernetes Ingress controller powered by NGINX for Layer 7 HTTP/HTTPS routing, SSL termination, and traffic splitting.
 
-- **[Apache APISIX (`apache/apisix`)](https://github.com/apache/apisix)** [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
+- **[Apache APISIX (`apache/apisix`)](https://github.com/apache/apisix)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
   Dynamic, real-time Apache open-source API gateway and load balancer featuring hot-reloading upstreams, weighted traffic splitting, gRPC transcoding, and Prometheus metrics.
 
-- **[OpenResty (`openresty/openresty`)](https://github.com/openresty/openresty)** [![GitHub stars](https://img.shields.io/github/stars/openresty/openresty?style=social&color=white)](https://github.com/openresty/openresty/stargazers)  
+- **[OpenResty (`openresty/openresty`)](https://github.com/openresty/openresty)** [![GitHub_Stars](https://img.shields.io/github/stars/openresty/openresty?style=social&color=white)](https://github.com/openresty/openresty/stargazers)  
   High-performance web platform bundling NGINX with LuaJIT for programmable dynamic load balancing, custom routing, and edge computing.
 
-- **[Linkerd (`linkerd/linkerd2`)](https://github.com/linkerd/linkerd2)** [![GitHub stars](https://img.shields.io/github/stars/linkerd/linkerd2?style=social&color=white)](https://github.com/linkerd/linkerd2/stargazers)  
+- **[Linkerd (`linkerd/linkerd2`)](https://github.com/linkerd/linkerd2)** [![GitHub_Stars](https://img.shields.io/github/stars/linkerd/linkerd2?style=social&color=white)](https://github.com/linkerd/linkerd2/stargazers)  
   CNCF graduated ultralight, Rust-powered service mesh for Kubernetes offering automatic mTLS, latency-aware load balancing, and traffic splitting.
 
-- **[BunkerWeb (`bunkerity/bunkerweb`)](https://github.com/bunkerity/bunkerweb)** [![GitHub stars](https://img.shields.io/github/stars/bunkerity/bunkerweb?style=social&color=white)](https://github.com/bunkerity/bunkerweb/stargazers)  
+- **[BunkerWeb (`bunkerity/bunkerweb`)](https://github.com/bunkerity/bunkerweb)** [![GitHub_Stars](https://img.shields.io/github/stars/bunkerity/bunkerweb?style=social&color=white)](https://github.com/bunkerity/bunkerweb/stargazers)  
   AGPL-3.0 next-generation open-source Web Application Firewall (WAF) and reverse proxy load balancer integrating ModSecurity, crowd-sourced threat intelligence, and automated TLS.
 
-- **[MetalLB (`metallb/metallb`)](https://github.com/metallb/metallb)** [![GitHub stars](https://img.shields.io/github/stars/metallb/metallb?style=social&color=white)](https://github.com/metallb/metallb/stargazers)  
+- **[MetalLB (`metallb/metallb`)](https://github.com/metallb/metallb)** [![GitHub_Stars](https://img.shields.io/github/stars/metallb/metallb?style=social&color=white)](https://github.com/metallb/metallb/stargazers)  
   Apache-2.0 network load-balancer implementation for bare-metal and self-hosted Kubernetes clusters using Layer 2 (ARP/NDP) and BGP routing protocols.
 
-- **[HAProxy (`haproxy/haproxy`)](https://github.com/haproxy/haproxy)** [![GitHub stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
+- **[HAProxy (`haproxy/haproxy`)](https://github.com/haproxy/haproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
   Industry-standard GPL-2.0 ultra-fast TCP/HTTP load balancer and reverse proxy renowned for microsecond latency, advanced stick-tables, and massive connection concurrency.
 
-- **[kgateway (`kgateway-dev/kgateway`)](https://github.com/kgateway-dev/kgateway)** [![GitHub stars](https://img.shields.io/github/stars/kgateway-dev/kgateway?style=social&color=white)](https://github.com/kgateway-dev/kgateway/stargazers)  
+- **[kgateway (`kgateway-dev/kgateway`)](https://github.com/kgateway-dev/kgateway)** [![GitHub_Stars](https://img.shields.io/github/stars/kgateway-dev/kgateway?style=social&color=white)](https://github.com/kgateway-dev/kgateway/stargazers)  
   CNCF sandbox cloud-native API gateway and AI inference traffic router built on Envoy supporting Kubernetes Gateway API, rate limiting, and LLM token-aware routing.
 
-- **[Zoraxy (`tobychui/zoraxy`)](https://github.com/tobychui/zoraxy)** [![GitHub stars](https://img.shields.io/github/stars/tobychui/zoraxy?style=social&color=white)](https://github.com/tobychui/zoraxy/stargazers)  
+- **[Zoraxy (`tobychui/zoraxy`)](https://github.com/tobychui/zoraxy)** [![GitHub_Stars](https://img.shields.io/github/stars/tobychui/zoraxy?style=social&color=white)](https://github.com/tobychui/zoraxy/stargazers)  
   Self-hosted Go reverse proxy and load balancer with a clean web UI, GeoIP filtering, and WebSocket support.
 
-- **[Facebook Katran (`facebookincubator/katran`)](https://github.com/facebookincubator/katran)** [![GitHub stars](https://img.shields.io/github/stars/facebookincubator/katran?style=social&color=white)](https://github.com/facebookincubator/katran/stargazers)  
+- **[Facebook Katran (`facebookincubator/katran`)](https://github.com/facebookincubator/katran)** [![GitHub_Stars](https://img.shields.io/github/stars/facebookincubator/katran?style=social&color=white)](https://github.com/facebookincubator/katran/stargazers)  
   GPL-2.0 high-performance Layer 4 load balancer built on eBPF and XDP (eXpress Data Path) processing millions of packets per second in the Linux kernel using Direct Server Return (DSR).
 
-- **[Keepalived (`acassen/keepalived`)](https://github.com/acassen/keepalived)** [![GitHub stars](https://img.shields.io/github/stars/acassen/keepalived?style=social&color=white)](https://github.com/acassen/keepalived/stargazers)  
+- **[Keepalived (`acassen/keepalived`)](https://github.com/acassen/keepalived)** [![GitHub_Stars](https://img.shields.io/github/stars/acassen/keepalived?style=social&color=white)](https://github.com/acassen/keepalived/stargazers)  
   GPL-2.0 routing and high-availability daemon providing Virtual Router Redundancy Protocol (VRRP) floating IPs and Linux Virtual Server (IPVS) Layer 4 load balancing.
 
-- **[Sozu (`sozu-proxy/sozu`)](https://github.com/sozu-proxy/sozu)** [![GitHub stars](https://img.shields.io/github/stars/sozu-proxy/sozu?style=social&color=white)](https://github.com/sozu-proxy/sozu/stargazers)  
+- **[Sozu (`sozu-proxy/sozu`)](https://github.com/sozu-proxy/sozu)** [![GitHub_Stars](https://img.shields.io/github/stars/sozu-proxy/sozu?style=social&color=white)](https://github.com/sozu-proxy/sozu/stargazers)  
   Rust-based hot-reconfigurable reverse proxy capable of updating routing tables and TLS certificates with zero dropped connections.
 
-- **[Envoy Gateway (`envoyproxy/gateway`)](https://github.com/envoyproxy/gateway)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/gateway?style=social&color=white)](https://github.com/envoyproxy/gateway/stargazers)  
+- **[Envoy Gateway (`envoyproxy/gateway`)](https://github.com/envoyproxy/gateway)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/gateway?style=social&color=white)](https://github.com/envoyproxy/gateway/stargazers)  
   CNCF open-source project managing Envoy Proxy as a standalone or Kubernetes-based application gateway implementing the Kubernetes Gateway API specification.
 
-- **[GLB Director (`github/glb-director`)](https://github.com/github/glb-director)** [![GitHub stars](https://img.shields.io/github/stars/github/glb-director?style=social&color=white)](https://github.com/github/glb-director/stargazers)  
+- **[GLB Director (`github/glb-director`)](https://github.com/github/glb-director)** [![GitHub_Stars](https://img.shields.io/github/stars/github/glb-director?style=social&color=white)](https://github.com/github/glb-director/stargazers)  
   GitHub's open-source Layer 4 edge load balancing director utilizing Linux IPVS and consistent hashing for zero-downtime draining.
 
-- **[Cloudflare River (`memorysafety/river`)](https://github.com/memorysafety/river)** [![GitHub stars](https://img.shields.io/github/stars/memorysafety/river?style=social&color=white)](https://github.com/memorysafety/river/stargazers)  
+- **[Cloudflare River (`memorysafety/river`)](https://github.com/memorysafety/river)** [![GitHub_Stars](https://img.shields.io/github/stars/memorysafety/river?style=social&color=white)](https://github.com/memorysafety/river/stargazers)  
   Open-source memory-safe reverse proxy application built on Cloudflare's Pingora framework by the Internet Security Research Group (ISRG) as a modern NGINX alternative.
 
-- **[gobetween (`yyyar/gobetween`)](https://github.com/yyyar/gobetween)** [![GitHub stars](https://img.shields.io/github/stars/yyyar/gobetween?style=social&color=white)](https://github.com/yyyar/gobetween/stargazers)  
+- **[gobetween (`yyyar/gobetween`)](https://github.com/yyyar/gobetween)** [![GitHub_Stars](https://img.shields.io/github/stars/yyyar/gobetween?style=social&color=white)](https://github.com/yyyar/gobetween/stargazers)  
   MIT-licensed minimalist, high-performance Layer 4 TCP/TLS/UDP load balancer written in Go with REST API management, dynamic service discovery, and Prometheus metrics.
 
 **Frameworks for building custom systems**: Combine **Keepalived + Katran / Cilium** (for kernel-level eBPF/XDP Layer 4 ingress) with **Envoy Proxy / HAProxy / Pingora** (for Layer 7 routing, TLS & circuit breaking), **MetalLB** (for Kubernetes bare-metal IPs), and **BIRD BGP** for a carrier-grade, open-source load balancing architecture.
